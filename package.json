@@ -23,17 +23,17 @@
     "check": "npm run lint && npm run typecheck && npm run test"
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "3.0.90",
+    "@ai-sdk/openai-compatible": "3.0.92",
     "@fly/sprites": "0.2.4",
     "@octokit/rest": "22.0.1",
     "@pinecone-database/pinecone": "9.2.0",
     "@typesafe-ai/sdk": "0.7.0",
-    "ai": "7.0.169",
+    "ai": "7.0.173",
     "box-node-sdk": "10.19.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
+    "@biomejs/biome": "2.6.8",
     "@types/node": "24.19.2",
     "typescript": "7.0.2",
     "vitest": "5.1.0"
