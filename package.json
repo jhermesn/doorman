@@ -23,20 +23,20 @@
     "check": "npm run lint && npm run typecheck && npm run test"
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "3.0.90",
-    "@fly/sprites": "0.2.4",
+    "@ai-sdk/openai-compatible": "3.0.97",
+    "@fly/sprites": "0.2.5",
     "@octokit/rest": "22.0.1",
     "@pinecone-database/pinecone": "9.2.0",
     "@typesafe-ai/sdk": "0.7.0",
-    "ai": "7.0.169",
-    "box-node-sdk": "10.19.0",
+    "ai": "7.0.186",
+    "box-node-sdk": "10.20.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "@types/node": "24.19.2",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "24.19.4",
     "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "overrides": {
     "basic-ftp": "6.2.6"
